@@ -1,0 +1,5 @@
+dist
+coverage
+.openai
+package-lock.json
+ТЗ_RegexLab.docx
